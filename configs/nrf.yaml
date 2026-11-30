@@ -1,4 +1,4 @@
-# AMISEF 5G Core - NRF configuration
+# 5G Core Telecom Network - NRF configuration
 #
 # The layout follows Open5GS `nrf.yaml`, so an existing Open5GS file works
 # for the keys listed here. Unknown keys are ignored.

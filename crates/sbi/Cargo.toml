@@ -1,6 +1,6 @@
 [package]
 name = "a5gc-sbi"
-description = "Service Based Interface models (TS 29.510, TS 29.571) for the AMISEF 5G Core"
+description = "Service Based Interface models (TS 29.510, TS 29.571) for the 5G Core Telecom Network"
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true

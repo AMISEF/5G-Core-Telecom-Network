@@ -1,8 +1,6 @@
 <div align="center">
 
-# AMISEF 5G Core
-
-### هسته 5G شبکه مخابرات
+# 5G Core Telecom Network
 
 **A memory-safe 5G Core Network in Rust, ported from Open5GS.**
 
@@ -26,7 +24,7 @@
 
 ## Overview
 
-AMISEF 5G Core is a rewrite of [Open5GS](https://github.com/open5gs/open5gs)
+5G Core Telecom Network is a rewrite of [Open5GS](https://github.com/open5gs/open5gs)
 in Rust. Open5GS is one of the most widely deployed open-source 5G Cores. It is written
 in C, follows 3GPP Release 17, and runs in private 5G networks, research labs
 and operator test beds around the world.
@@ -241,7 +239,7 @@ tests with real message bytes or 3GPP vectors, and keep `unsafe` out.
 
 Copyright © 2026 **AMISEF**. Created and maintained by AMISEF.
 
-AMISEF 5G Core is free software, licensed under the
+5G Core Telecom Network is free software, licensed under the
 [GNU Affero General Public License v3.0 or later](LICENSE). Because this
 project is a port of Open5GS, it uses the same license, and the Open5GS authors
 keep the copyright in their original work. See [COPYRIGHT](COPYRIGHT) and

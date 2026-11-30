@@ -1,6 +1,6 @@
 [package]
 name = "a5gc-nas"
-description = "5GS NAS (TS 24.501) headers, mobile identity and 5GMM messages for the AMISEF 5G Core"
+description = "5GS NAS (TS 24.501) headers, mobile identity and 5GMM messages for the 5G Core Telecom Network"
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true

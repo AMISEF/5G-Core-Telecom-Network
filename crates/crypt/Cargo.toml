@@ -1,6 +1,6 @@
 [package]
 name = "a5gc-crypt"
-description = "Milenage (TS 35.206) and 5G/EPS key derivation (TS 33.501, TS 33.401) for the AMISEF 5G Core"
+description = "Milenage (TS 35.206) and 5G/EPS key derivation (TS 33.501, TS 33.401) for the 5G Core Telecom Network"
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true

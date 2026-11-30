@@ -1,6 +1,6 @@
 # Security Policy
 
-AMISEF 5G Core implements protocols that sit at the heart of a mobile
+5G Core Telecom Network implements protocols that sit at the heart of a mobile
 network: subscriber authentication, key derivation and the control of user
 traffic. We treat security reports as our highest priority and thank everyone
 who reports a problem responsibly.

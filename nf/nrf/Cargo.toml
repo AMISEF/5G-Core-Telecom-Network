@@ -1,6 +1,6 @@
 [package]
 name = "a5gc-nrf"
-description = "Network Repository Function (NRF) of the AMISEF 5G Core"
+description = "Network Repository Function (NRF) of the 5G Core Telecom Network"
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true

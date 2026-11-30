@@ -13,7 +13,7 @@ use std::process::ExitCode;
 use clap::Parser;
 use tracing_subscriber::EnvFilter;
 
-/// Network Repository Function of the AMISEF 5G Core.
+/// Network Repository Function of the 5G Core Telecom Network.
 #[derive(Debug, Parser)]
 #[command(version, about)]
 struct Args {

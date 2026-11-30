@@ -1,6 +1,6 @@
 [package]
 name = "a5gc-pfcp"
-description = "PFCP (TS 29.244, N4/Sxa/Sxb) message and IE codec for the AMISEF 5G Core"
+description = "PFCP (TS 29.244, N4/Sxa/Sxb) message and IE codec for the 5G Core Telecom Network"
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true

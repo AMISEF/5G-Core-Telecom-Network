@@ -1,6 +1,6 @@
 [package]
 name = "a5gc-core"
-description = "Core 3GPP identity types (PLMN, AMF-ID, S-NSSAI, SUPI, TBCD, FQDN) for the AMISEF 5G Core"
+description = "Core 3GPP identity types (PLMN, AMF-ID, S-NSSAI, SUPI, TBCD, FQDN) for the 5G Core Telecom Network"
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true
