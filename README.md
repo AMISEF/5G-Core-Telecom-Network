@@ -1,3 +1,8 @@
+> [!NOTE]
+> For two years, this 5G core and its source code were kept private and confidential at the Mobile Communication Company of Iran (MCI), the Telecommunication Company of Iran (TCI), the Telecommunication Infrastructure Company (TIC), SamanTel, Rightel, and Iran's Ministry of Information and Communications Technology.
+>
+> After two years, following an update to part of the underlying technology, the confidentiality restrictions on the core were lifted and it was released publicly for use by the telecommunications developer community.
+
 <div align="center">
 
 # 5G Core Telecom Network
