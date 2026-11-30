@@ -1,0 +1,46 @@
+AMISEF 5G Core
+Copyright (C) 2026 AMISEF. All rights reserved where not granted by the license.
+
+Creator and copyright holder of the Rust implementation: AMISEF
+https://github.com/AMISEF
+
+This program is free software: you can redistribute it and/or modify it
+under the terms of the GNU Affero General Public License as published by the
+Free Software Foundation, either version 3 of the License, or (at your
+option) any later version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT
+ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS
+FOR A PARTICULAR PURPOSE. See the GNU Affero General Public License for more
+details.
+
+You should have received a copy of the GNU Affero General Public License
+along with this program (see the LICENSE file). If not, see
+<https://www.gnu.org/licenses/>.
+
+-------------------------------------------------------------------------------
+Scope of the AMISEF copyright
+-------------------------------------------------------------------------------
+
+AMISEF owns the copyright in the Rust source code, documentation, tests and
+build files of this repository, with the exception of the files listed below.
+
+The Rust code is a port of Open5GS. A port is a derivative work, so it is
+distributed under the same license as the original (AGPL-3.0-or-later) and the
+original authors keep the copyright in their own work. Each Rust source file
+names the Open5GS files it was ported from.
+
+-------------------------------------------------------------------------------
+Third-party code included in this repository
+-------------------------------------------------------------------------------
+
+upstream/open5gs/  (reference copy of the C sources being ported)
+    Open5GS v2.8.0, https://github.com/open5gs/open5gs
+    Copyright (C) 2019-2025 by Sukchan Lee <acetcom@gmail.com>
+    License: GNU AGPL-3.0-or-later (upstream/open5gs/LICENSE)
+
+upstream/open5gs/lib/crypt/milenage.c, milenage.h
+    Copyright (c) 2006-2007 Jouni Malinen <j@w1.fi>
+    License: BSD (as stated in the file header)
+
+See NOTICE for the full list of attributions.

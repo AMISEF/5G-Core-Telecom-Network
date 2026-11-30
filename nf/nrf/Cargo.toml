@@ -1,0 +1,35 @@
+[package]
+name = "a5gc-nrf"
+description = "Network Repository Function (NRF) of the AMISEF 5G Core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+keywords.workspace = true
+categories.workspace = true
+
+[[bin]]
+name = "a5gc-nrfd"
+path = "src/main.rs"
+
+[dependencies]
+a5gc-core.workspace = true
+a5gc-sbi.workspace = true
+axum.workspace = true
+clap.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+serde_yaml.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+
+[dev-dependencies]
+tower.workspace = true
+http-body-util.workspace = true
+
+[lints]
+workspace = true

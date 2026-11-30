@@ -1,0 +1,42 @@
+AMISEF 5G Core
+Copyright (C) 2026 AMISEF
+
+This product is a Rust port of Open5GS and includes, or is derived from, the
+following third-party work.
+
+1. Open5GS
+   https://github.com/open5gs/open5gs (version 2.8.0, commit 157f611)
+   Copyright (C) 2019-2025 by Sukchan Lee <acetcom@gmail.com>
+   License: GNU Affero General Public License v3.0 or later
+
+   Ported to Rust in this repository:
+     lib/proto/types.c        -> crates/core
+     lib/crypt/milenage.c     -> crates/crypt (milenage)
+     lib/crypt/ogs-kdf.c      -> crates/crypt (kdf)
+     lib/gtp/v1, lib/gtp      -> crates/gtp
+     lib/pfcp                 -> crates/pfcp
+     lib/nas/5gs              -> crates/nas
+     lib/sbi/openapi          -> crates/sbi
+     src/nrf                  -> nf/nrf
+
+   A verbatim copy of the ported C files is kept in upstream/open5gs/ for
+   review, together with the Open5GS license.
+
+2. Milenage reference implementation (hostap / wpa_supplicant)
+   Copyright (c) 2006-2007 Jouni Malinen <j@w1.fi>
+   License: BSD
+   Included as upstream/open5gs/lib/crypt/milenage.c and milenage.h, and
+   ported to crates/crypt.
+
+3. 3GPP specifications
+   Test vectors in crates/crypt come from 3GPP TS 35.208 (Milenage test set 1).
+   Message formats follow 3GPP TS 23.003, TS 24.501, TS 29.244, TS 29.281,
+   TS 29.510, TS 29.571, TS 33.220, TS 33.401 and TS 33.501.
+
+4. Rust crates
+   Dependencies fetched by Cargo (aes, hmac, sha2, subtle, serde, axum, tokio
+   and others) are used under their own MIT and/or Apache-2.0 licenses.
+   Cargo.lock lists the exact versions.
+
+"Open5GS" is a trademark of its owners. This project is not affiliated with
+or endorsed by the Open5GS project.

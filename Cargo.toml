@@ -1,0 +1,55 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/core",
+    "crates/crypt",
+    "crates/gtp",
+    "crates/pfcp",
+    "crates/nas",
+    "crates/sbi",
+    "nf/nrf",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "AGPL-3.0-or-later"
+authors = ["AMISEF"]
+repository = "https://github.com/AMISEF/5G-Core-Telecom-Network"
+keywords = ["5g", "5gc", "telecom", "3gpp", "core-network"]
+categories = ["network-programming"]
+
+[workspace.dependencies]
+a5gc-core = { path = "crates/core", version = "0.1.0" }
+a5gc-sbi = { path = "crates/sbi", version = "0.1.0" }
+
+aes = "0.8"
+hmac = "0.12"
+sha2 = "0.10"
+subtle = "2.5"
+hex = "0.4"
+thiserror = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_yaml = "0.9"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "net", "signal", "time", "sync"] }
+axum = { version = "0.8", default-features = false, features = ["http1", "http2", "json", "query", "tokio"] }
+tower = { version = "0.5", features = ["util"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
+clap = { version = "4", features = ["derive"] }
+http-body-util = "0.1"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+missing_debug_implementations = "warn"
+
+[workspace.lints.clippy]
+unwrap_used = "warn"
+expect_used = "warn"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+panic = "abort"

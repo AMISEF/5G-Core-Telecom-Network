@@ -1,0 +1,18 @@
+[package]
+name = "a5gc-pfcp"
+description = "PFCP (TS 29.244, N4/Sxa/Sxb) message and IE codec for the AMISEF 5G Core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+keywords.workspace = true
+categories.workspace = true
+
+[dependencies]
+a5gc-core.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true

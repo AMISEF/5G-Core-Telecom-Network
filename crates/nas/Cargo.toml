@@ -1,0 +1,19 @@
+[package]
+name = "a5gc-nas"
+description = "5GS NAS (TS 24.501) headers, mobile identity and 5GMM messages for the AMISEF 5G Core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+keywords.workspace = true
+categories.workspace = true
+
+[dependencies]
+a5gc-core.workspace = true
+thiserror.workspace = true
+hex.workspace = true
+
+[lints]
+workspace = true

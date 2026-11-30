@@ -1,0 +1,27 @@
+# AMISEF 5G Core - NRF configuration
+#
+# The layout follows Open5GS `nrf.yaml`, so an existing Open5GS file works
+# for the keys listed here. Unknown keys are ignored.
+
+logger:
+  level: info            # error | warn | info | debug | trace (RUST_LOG overrides)
+
+global:
+  max:
+    nf_instances: 4096   # upper bound on registered NF instances
+
+nrf:
+  serving:               # PLMNs this NRF serves; NFs from other PLMNs are refused
+    - plmn_id:
+        mcc: 999         # 999-70 is the Open5GS test network
+        mnc: 70
+  sbi:
+    server:
+      - address: 127.0.0.10
+        port: 7777
+
+time:
+  nf_instance:
+    heartbeat: 10            # seconds, given to NFs that do not ask for a value
+    no_heartbeat_margin: 1   # grace period before a silent NF is removed
+    validity: 3600           # validityPeriod of discovery results, seconds

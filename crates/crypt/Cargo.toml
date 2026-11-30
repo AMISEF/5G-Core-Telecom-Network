@@ -1,0 +1,25 @@
+[package]
+name = "a5gc-crypt"
+description = "Milenage (TS 35.206) and 5G/EPS key derivation (TS 33.501, TS 33.401) for the AMISEF 5G Core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+keywords.workspace = true
+categories.workspace = true
+
+[dependencies]
+a5gc-core.workspace = true
+aes.workspace = true
+hmac.workspace = true
+sha2.workspace = true
+subtle.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+hex.workspace = true
+
+[lints]
+workspace = true
